@@ -45,6 +45,7 @@
                         <br><br>
                 —Me parece que el paisaje se va, se diluye, se muere. Francamente, me deprime.`,
             `Estamos perdiendo la saludable costumbre de la esperanza`,
+            `Creo que a partir de esta noche, murmuró, nos hemos acercado más, creo que ya somos pareja.`,
             `Estar feliz y sin embargo no ser feliz.
             Ah, pero nunca imaginé que el estar feliz incluyera ¿sabes?
             tanta tristeza`,
@@ -55,19 +56,12 @@
             y cuatro días son probablemente demasiado tiempo como precio de algún error`,
             `el astutísimo neruda preguntaba en una de sus odas ahora primavera dime para qué sirves
             y a quién sirves suerte que me acordé / para qué sirves /
-            yo diría que para rescatarlo a uno de cualquier pozo`,
-            `Creo que a partir de esta noche, murmuró, nos hemos acercado más, creo que ya somos pareja.`
+            yo diría que para rescatarlo a uno de cualquier pozo`
         ];
         let currentPhraseIndex = 0;
 
         document.getElementById('canvas').addEventListener("click", () => {
-            let image = null;
-            if (Math.random() < 0.5) {
-                image = "https://cloudfront-us-east-1.images.arcpublishing.com/metroworldnews/DHP5VQJOSRCWPIE7EGCMTC2M2U.png"
-            } else {
-                image = "https://i.ytimg.com/vi/CHIThgNWg_8/hqdefault.jpg"
-            }
-
+            let image = image = "https://cloudfront-us-east-1.images.arcpublishing.com/metroworldnews/DHP5VQJOSRCWPIE7EGCMTC2M2U.png"
 
             // Cargar o inicializar los conteos
             let counts = JSON.parse(localStorage.getItem('phraseCounts')) || Array(phrases.length).fill(0);
